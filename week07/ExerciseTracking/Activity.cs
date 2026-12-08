@@ -18,7 +18,7 @@ public abstract class Activity
     public abstract double GetSpeed();
     public abstract double GetPace();
 
-    public virtual string GetSummary()
+    public string GetSummary()
     {
         double distance = GetDistance();
         double speed = GetSpeed();
